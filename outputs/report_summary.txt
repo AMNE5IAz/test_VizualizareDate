@@ -1,0 +1,97 @@
+Churn global: 2.7%
+
+Statistici descriptive:
+        MonthlyRevenue    Age  TenureMonths  SatisfactionScore
+mean             81.26  45.68         32.28               7.11
+median           67.28  46.00         34.00               7.10
+min               8.62  18.00          1.00               3.60
+max             303.20  74.00         60.00               9.90
+std              55.87  16.71         16.58               1.05
+
+
+Frecvente plan:
+PlanType
+Standard    121
+Basic       111
+Premium      68
+
+Frecvente segment:
+Segment
+Individual    224
+SME            76
+
+Frecvente regiune:
+Region
+Chișinău    85
+Centru      83
+Nord        75
+Sud         57
+
+
+Churn pe plan / regiune / segment:
+PlanType
+Basic       0.9
+Premium     1.5
+Standard    5.0
+Region
+Centru      3.6
+Chișinău    2.4
+Nord        2.7
+Sud         1.8
+Segment
+Individual    2.2
+SME           3.9
+
+
+Satisfactie medie churn vs non:
+Churn
+0    7.14
+1    5.98
+
+Tichete si plati intarziate medii (churn):
+       NumTicketsLast6M  LatePaymentsLast6M
+Churn                                      
+0                  2.00                1.04
+1                  2.88                1.38
+
+Corelatii cu churn:
+SatisfactionScore   -0.179
+TenureMonths         0.006
+NumTicketsLast6M     0.103
+Churn                1.000
+
+Churn pe benzi de satisfactie:
+SatisfactionScore
+1-4     100.0
+5-7       4.2
+8-10      0.6
+
+Churn pe benzi de tichete:
+NumTicketsLast6M
+0-1    1.8
+2-3    2.0
+4+     7.7
+
+Churn pe risc:
+RiskCategory
+Low        1.7
+Medium     2.4
+High      18.8
+
+
+Clienti recomandati pentru oferta (ID, cost, marja, net):
+CustomerID  RetentionOfferCost  ExpectedMarginNext6M  NetValueOffer
+      C175               12.69                619.25         575.60
+      C148               11.00                417.72         385.83
+      C286               49.60                393.14         323.88
+      C099               50.62                285.38         220.49
+      C250               29.28                233.33         192.38
+      C004               33.83                205.34         161.24
+      C118               39.16                150.17         103.50
+      C155               43.09                123.91          74.62
+      C079               33.63                111.14          71.95
+      C290               45.95                 98.33          47.46
+      C196               26.29                 75.70          45.63
+      C280               15.71                 58.92          40.26
+      C144               37.23                 54.14          14.20
+      C156               20.96                 29.26           6.84

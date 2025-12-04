@@ -1,0 +1,15 @@
+CustomerID,Segment,Region,Age,Gender,TenureMonths,PlanType,NumServices,MonthlyRevenue,NumTicketsLast6M,AvgResolutionTimeHours,LatePaymentsLast6M,Autopay,SatisfactionScore,Churn,RetentionOfferCost,ExpectedMarginNext6M,RiskScore,RiskCategory,RetentionProbAfterOffer,NetValueOffer
+C175,Individual,Centru,43,F,25,Premium,4,258.02,4,18.4,2,0,5.0,0,12.69,619.25,6,High,0.95,575.5975
+C148,Individual,Chișinău,66,F,12,Premium,3,174.05,4,38.9,2,1,3.6,1,11.0,417.72,5,High,0.95,385.834
+C286,Individual,Nord,56,F,1,Premium,3,163.81,4,22.4,1,0,4.9,0,49.6,393.14,6,High,0.95,323.8829999999999
+C099,Individual,Chișinău,66,M,35,Standard,4,118.91,4,6.5,3,0,5.1,0,50.62,285.38,6,High,0.95,220.49099999999999
+C250,SME,Chișinău,57,F,44,Standard,3,97.22,5,36.7,1,0,4.7,0,29.28,233.33,5,High,0.95,192.3835
+C004,Individual,Sud,59,M,22,Basic,4,85.56,5,39.8,0,0,5.4,0,33.83,205.34,5,High,0.95,161.243
+C118,Individual,Centru,23,M,17,Standard,2,62.57,4,19.4,1,0,5.8,0,39.16,150.17,5,High,0.95,103.5015
+C155,SME,Nord,32,M,17,Standard,2,51.63,4,10.5,2,0,5.4,0,43.09,123.91,6,High,0.95,74.62449999999998
+C079,Individual,Chișinău,61,F,2,Basic,2,46.31,5,18.1,2,0,5.7,1,33.63,111.14,7,High,0.95,71.953
+C290,Individual,Nord,55,F,45,Standard,1,40.97,4,33.6,0,0,5.6,1,45.95,98.33,5,High,0.95,47.463499999999996
+C196,Individual,Centru,19,F,7,Standard,1,31.54,2,45.1,3,0,5.8,0,26.29,75.7,5,High,0.95,45.62500000000001
+C280,SME,Centru,32,M,10,Basic,1,24.55,5,40.3,2,1,5.3,0,15.71,58.92,6,High,0.95,40.263999999999996
+C144,Individual,Centru,21,M,51,Standard,2,22.56,4,23.5,0,0,5.2,0,37.23,54.14,5,High,0.95,14.203000000000003
+C156,Individual,Centru,28,M,10,Basic,1,12.19,1,30.8,2,0,5.8,0,20.96,29.26,5,High,0.95,6.837
